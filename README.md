@@ -77,11 +77,14 @@ bash src/train.sh
 If you find this code useful for your research, please cite our paper (**Accepted by AAAI 2026**):
 
 ```bibtex
-@article{xie2025psa,
+@inproceedings{xie2026psa,
   title={PSA-MF: Personality-Sentiment Aligned Multi-Level Fusion for Multimodal Sentiment Analysis},
   author={Xie, Heng and Zhu, Kang and Wen, Zhengqi and Tao, Jianhua and Liu, Xuefei and Fu, Ruibo and Li, Changsheng},
-  journal={arXiv preprint arXiv:2512.01442},
-  year={2025}
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  volume={40},
+  number={3},
+  pages={2191--2199},
+  year={2026}
 }
 ```
 
