@@ -1,5 +1,5 @@
 # PSA-MF: Personality-Sentiment Aligned Multi-Level Fusion for Multimodal Sentiment Analysis
-
+[![Conference](https://img.shields.io/badge/AAAI-2026-blue.svg)](https://aaai.org/)
 ![Python 3.8](https://img.shields.io/badge/python-3.8-blue.svg)
 ![PyTorch 1.8](https://img.shields.io/badge/pytorch-1.8-orange.svg)
 
