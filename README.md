@@ -3,7 +3,7 @@
 ![Python 3.8](https://img.shields.io/badge/python-3.8-blue.svg)
 ![PyTorch 1.8](https://img.shields.io/badge/pytorch-1.8-orange.svg)
 
-This repository contains the official PyTorch implementation of the paper: **"PSA-MF: Personality-Sentiment Aligned Multi-Level Fusion for Multimodal Sentiment Analysis"**.
+This repository contains the official PyTorch implementation of the paper: **"[PSA-MF: Personality-Sentiment Aligned Multi-Level Fusion for Multimodal Sentiment Analysis](https://ojs.aaai.org/index.php/AAAI/article/view/37202)"**.
 
 PSA-MF is a personality-sentiment aligned multi-level fusion framework that achieves state-of-the-art results by integrating personality traits for personalized feature extraction and employing a multi-level fusion strategy to deeply synchronize textual, visual, and audio modalities.
 
